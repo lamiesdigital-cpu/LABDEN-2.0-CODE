@@ -1,0 +1,26 @@
+{
+  "name": "labden-2.0",
+  "version": "0.0.1",
+  "private": true,
+  "description": "LABDEN 2.0 — ERP multi-tenant para laboratorios dentales",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "turbo dev",
+    "build": "turbo build",
+    "lint": "turbo lint",
+    "typecheck": "turbo typecheck",
+    "test": "turbo test",
+    "verificar": "npm run lint && npm run typecheck && npm run test"
+  },
+  "devDependencies": {
+    "turbo": "^2.3.0",
+    "typescript": "^5.7.0"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "packageManager": "npm@10.9.0"
+}
